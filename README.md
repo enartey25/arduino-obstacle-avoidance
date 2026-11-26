@@ -1,4 +1,27 @@
-# Autonomous RL Car: Continuous-Like Simulation-to-Arduino Deployment
+<!-- readme-art:start -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <img src="assets/readme/hero-light.svg" width="100%" alt="Q-Learning Car: A robot car that learned to dodge obstacles in simulation, then drove for real on an Arduino Uno with 2 KB of RAM.">
+</picture>
+
+<img src="https://img.shields.io/badge/status-shipped-e8c547?style=for-the-badge&labelColor=06180f" alt="status: shipped"> <img src="https://img.shields.io/badge/board-Arduino%20Uno-e8c547?style=for-the-badge&labelColor=06180f" alt="board: Arduino Uno"> <img src="https://img.shields.io/badge/driver-L298N-e8c547?style=for-the-badge&labelColor=06180f" alt="driver: L298N">
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stats-dark.svg">
+  <img src="assets/readme/stats-light.svg" width="100%" alt="81 B flash for the whole policy; 0 B SRAM used by the policy; 7 variable-speed actions">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow-dark.svg">
+  <img src="assets/readme/flow-light.svg" width="100%" alt="How it works: Sense → Discretise → Learn → Export → Drive">
+</picture>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,arduino,cpp&theme=dark" alt="Built with: python, arduino, cpp"></p>
+<!-- readme-art:end -->
 
 **Target Hardware:** Arduino Uno (ATmega328P, 16 MHz, 2 KB SRAM, 32 KB Flash)  
 **Sensors:** 4x HC-SR04 Ultrasonic Distance Sensors (UP, DOWN, LEFT, RIGHT)  
